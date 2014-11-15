@@ -1,1 +1,2 @@
-Welcome to the watson wiki!
+- 01 serves as an introduction to the tools we use and how we use them
+- 02 describes how this project was bootstrapped
