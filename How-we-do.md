@@ -1,0 +1,63 @@
+Watson is a series-tracker for TV, a guide to what's on (do you get it? Do you?). It's similar to BetaSeries or ShowTime, in that you should be able to track the shows that you're watching (and which episodes you've seen).
+
+I wanted to describe how we build apps at Novoda, using an app I wrote as an example. This would include all stages of the project, even how we use tools like GitHub, Basecamp and JIRA to keep everyone involved and invested throughout the project.
+
+I chose to work on Watson because I wasn't fond of any of the existing series trackers ("it's not you, it's me"). It should be quite a visual app so it can highlight the design stages, and also serve as a testbed for an increasing interest I have in accessibility in Android apps.
+
+This is how we do.
+
+# Tools
+
+This year, Paul and Xavi have been delivering their Software Craftsmanship talk, [Y U No CRAFTSMAN](https://speakerdeck.com/xrigau/y-u-no-craftsman), describing how we work at Novoda, and how we try to encompass the [principles of software craftsmanship](http://manifesto.softwarecraftsmanship.org) in our day-to-day work. But where would a craftsperson be without their set of tools?
+
+What we'll need for this project (subject to change, because... err... agile!):
+
+- JIRA
+- BaseCamp, Google Drive
+- GitHub, Jenkins
+- Android Studio, Genymotion
+
+## JIRA
+_alternatives: Pivotal Tracker, Trello, RedMine_
+
+We use JIRA to organise our time - it provides visibility to all the tasks that we have indicated that we _want_ to achieve in the current sprint and the current status of each of those tasks.
+
+We only add a task (/bug/story) to a sprint when all the dependencies for that task have been met - we shouldn't start a sprint with tasks that cannot be completed because another task needs to be completed first.
+
+For example, if there is task to _"Update the buttons on Screen X to match the design"_ then before this task can be added to the sprint:
+
+- the design mockup
+- the design spec (paddings, colors, typefaces)
+- all required assets (9 patches in all the relevant densities)
+
+should be available as attachments to the task _in_ JIRA; a random developer should be able to jump onto the project and have all the things needed to complete the task, without having to hunt things down in various places/chase up designers for missing assets.
+
+JIRA is used not only as a tool to help us organise our time - it's used to track our progress and promotes accountability (both of the development team and the product owner).
+
+It's important to remember you are a team (never clients vs. development). With this in mind, create tasks with clear and unambiguous acceptance criteria. If during a sprint review, the acceptance criteria is met, but the product owner isn't happy, we still mark the task as complete, and create a new one. What time is it? EXAMPLE TIME!
+
+> In order to be assured my data is up to date, as Finn, I want manually refresh my data
+>
+> Given I am on the data screen,  
+> When I press the "Fetch data" button,  
+> The app should present the most up-to-date data
+
+<Example A>
+
+PO: "Hmm, this is a bit jarring. You click the button, nothing happens, then BOOM new data? Why is there no loading indicator? We can't ship this."
+
+You: "The current implementation matches the existing acceptance criteria so this story should be accepted as complete. You're right though, this is jarring - let's add a new story, with acceptance criteria that covers the missing aspects."
+
+> In order to be assured my data is up to date, as Finn, I want to see feedback when I refresh my data manually
+>
+> Given I am on the data the data screen,  
+> When I trigger a manual refresh,  
+> The app should display a loading indicator that disappears when the data loads
+
+<Example B>
+
+PO: nice.
+
+# Basecamp, Google Drive
+_alternatives to Basecamp: Freedcamp_  
+_alternatives to Google Drive: Dropbox, SugarSync, Box.com_
