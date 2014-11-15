@@ -100,3 +100,5 @@ Since Genymotion v2, I can't develop on Android without it. It starts quickly, a
 - A physical whiteboard and dry-erase markers to plan things out/draw diagrams
 - Google Keep (or a whiteboard) for the day's TODO list
 - I find SourceTree is invaluable for breaking up changes into small chunks when you've gone too far between commits. On Linux, I used Gitg.
+
+I'll document the process throughout work on Watson, to better explain how I use the tools listed above and to help describe the (ever-changing) process at Novoda. Stay tuned!
