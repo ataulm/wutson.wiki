@@ -58,6 +58,8 @@ You: "The current implementation matches the existing acceptance criteria so thi
 
 PO: nice.
 
+Watson will have a private JIRA board (though I may switch to a public Pivotal Tracker/Trello after a while).
+
 # Basecamp, Google Drive
 _alternatives to Basecamp: Freedcamp_  
 _alternatives to Google Drive: Dropbox, SugarSync, Box.com_
@@ -67,3 +69,34 @@ We attach final assets to JIRA tickets so that developers have what they need to
 At Novoda, we use Basecamp for discussion. Often, our designers will show designs here for discussion with the client. This can include anything from sketches to mock ups, but the point is that the discussion is open and focused (want to talk about something else? Start a new thread). Once a design has been okayed, the final assets will be added to the relevant JIRA tickets.
 
 PSDs, AI and other original files will be handled by the design team. We've got a shared Google Drive (for the project) but the design team (as of writing) also use Dropbox internally because it handles syncing of large files a lot quicker than Drive right now.
+
+Watson won't use Basecamp nor Google Drive as I'll be working on my own.
+
+# GitHub, Jenkins
+_alternatives to GitHub: BitBucket, Beanstalk_  
+_alternatives to Jenkins: Travis CI, AnthillPro, Greenhouse CI_
+
+All our projects are version controlled using git and we've grown our process to accommodate some of the features available in GitHub, namely Pull Requests (code review) and GitHub wiki.
+
+Anything that hits our main branch (master/develop) has gone through the pull request process. We've also setup Jenkins, a continuous integration server, to trigger a build whenever something has been merged into the main branch.
+
+Watson will be developed on a [public repo using GitHub](http://www.github.com/ataulm/watson) but won't be using a PR process. I've set my default branch to be `dev` and I'll be working on feature branches, and merging back into `dev`. Commits at which releases are made will be merged into `master`.
+
+Watson won't use a CI.
+
+# Android Studio, Genymotion
+_alternatives to Android Studio: IntelliJ IDEA, Eclipse_  
+_alternatives to Genymotion: Intel-powered Android emulator, real devices_
+
+We've been using Android Studio since it was released at Novoda. It's approaching a 1.0 release and we consider it stable enough for development.
+
+On client projects, we've generally stuck to the stable versions, and only the team lead can give the OK to update so as not to waste time with broken tools.
+
+Given Watson isn't being developed for a paying client, I'll be running the canary build, and all the latest build tools.
+
+Since Genymotion v2, I can't develop on Android without it. It starts quickly, and I can deploy relatively quickly. The downside is that you need to buy the pro version for screen recording capabilities (we always add screenshots/gifs to pull requests when the UI changes) but I'm happy to switch to a real device when I need to.
+
+# Other tools
+- A physical whiteboard and dry-erase markers to plan things out/draw diagrams
+- Google Keep (or a whiteboard) for the day's TODO list
+- I find SourceTree is invaluable for breaking up changes into small chunks when you've gone too far between commits. On Linux, I used Gitg.
