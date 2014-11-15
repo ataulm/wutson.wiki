@@ -2,7 +2,7 @@ Watson is a series-tracker for TV, a guide to what's on (do you get it? Do you?)
 
 I wanted to describe how we build apps at Novoda, using an app I wrote as an example. This would include all stages of the project, even how we use tools like GitHub, Basecamp and JIRA to keep everyone involved and invested throughout the project.
 
-I chose to work on Watson because I wasn't fond of any of the existing series trackers ("it's not you, it's me"). It should be quite a visual app so it can highlight the design stages, and also serve as a testbed for an increasing interest I have in accessibility in Android apps.
+I chose to work on Watson because I wasn't fond of any of the existing series trackers ("it's not you... it's me"). It should be quite a visual app so it can highlight the design stages, and also serve as a testbed for an increasing interest I have in accessibility in Android apps.
 
 This is how we do.
 
@@ -42,7 +42,7 @@ It's important to remember you are a team (never clients vs. development). With 
 > When I press the "Fetch data" button,  
 > The app should present the most up-to-date data
 
-![App implementing acceptance criteria as-is](https://raw.githubusercontent.com/wiki/ataulm/watson/acceptance_criteria_poor.gif)
+<center>![App implementing acceptance criteria as-is](https://raw.githubusercontent.com/wiki/ataulm/watson/acceptance_criteria_poor.gif)</center>
 
 PO: "Hmm, this is a bit jarring. You click the button, nothing happens, then BOOM new data? Why is there no loading indicator? We can't ship this."
 
@@ -54,7 +54,7 @@ You: "The current implementation matches the existing acceptance criteria so thi
 > When I trigger a manual refresh,  
 > The app should display a loading indicator that disappears when the data loads
 
-![App implementing new, more specific acceptance criteria](https://raw.githubusercontent.com/wiki/ataulm/watson/acceptance_criteria_better.gif)
+<center>![App implementing new, more specific acceptance criteria](https://raw.githubusercontent.com/wiki/ataulm/watson/acceptance_criteria_better.gif)</center>
 
 PO: nice.
 
