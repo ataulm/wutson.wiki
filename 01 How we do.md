@@ -1,4 +1,4 @@
-Watson is a series-tracker for TV, a guide to what's on (do you get it? Do you?). It's similar to BetaSeries or ShowTime, in that you should be able to track the shows that you're watching (and which episodes you've seen).
+Watson is a series-tracker for TV, a guide to what's on (do you get it? Do you?). It's similar to SeriesGuide or SeriesAddict, in that you should be able to track the shows that you're watching (and which episodes you've seen).
 
 I wanted to describe how we build apps at Novoda, using an app I wrote as an example. This would include all stages of the project, even how we use tools like GitHub, Basecamp and JIRA to keep everyone involved and invested throughout the project.
 
