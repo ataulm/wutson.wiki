@@ -42,7 +42,7 @@ It's important to remember you are a team (never clients vs. development). With 
 > When I press the "Fetch data" button,  
 > The app should present the most up-to-date data
 
-<Example A>
+![App implementing acceptance criteria as-is](https://raw.githubusercontent.com/wiki/ataulm/watson/acceptance_criteria_poor.gif)
 
 PO: "Hmm, this is a bit jarring. You click the button, nothing happens, then BOOM new data? Why is there no loading indicator? We can't ship this."
 
@@ -54,7 +54,7 @@ You: "The current implementation matches the existing acceptance criteria so thi
 > When I trigger a manual refresh,  
 > The app should display a loading indicator that disappears when the data loads
 
-<Example B>
+![App implementing new, more specific acceptance criteria](https://raw.githubusercontent.com/wiki/ataulm/watson/acceptance_criteria_better.gif)
 
 PO: nice.
 
