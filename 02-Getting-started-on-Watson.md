@@ -1,0 +1,1 @@
+So, what's the best way to get started with a project?
