@@ -42,7 +42,8 @@ It's important to remember you are a team (never clients vs. development). With 
 > When I press the "Fetch data" button,  
 > The app should present the most up-to-date data
 
-<center><img src="https://raw.githubusercontent.com/wiki/ataulm/watson/acceptance_criteria_poor.gif" alt="App implementing acceptance criteria as-is" width="240px" /></center>
+<div>
+<img margin="0 auto 0 auto" src="https://raw.githubusercontent.com/wiki/ataulm/watson/acceptance_criteria_poor.gif" alt="App implementing acceptance criteria as-is" width="240px" /></div>
 
 PO: "Hmm, this is a bit jarring. You click the button, nothing happens, then BOOM new data? Why is there no loading indicator? We can't ship this."
 
