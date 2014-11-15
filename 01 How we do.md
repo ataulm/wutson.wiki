@@ -61,3 +61,9 @@ PO: nice.
 # Basecamp, Google Drive
 _alternatives to Basecamp: Freedcamp_  
 _alternatives to Google Drive: Dropbox, SugarSync, Box.com_
+
+We attach final assets to JIRA tickets so that developers have what they need to implement a feature. What about discussion and iteration, and WIP/original PSDs and stuff?
+
+At Novoda, we use Basecamp for discussion. Often, our designers will show designs here for discussion with the client. This can include anything from sketches to mock ups, but the point is that the discussion is open and focused (want to talk about something else? Start a new thread). Once a design has been okayed, the final assets will be added to the relevant JIRA tickets.
+
+PSDs, AI and other original files will be handled by the design team. We've got a shared Google Drive (for the project) but the design team (as of writing) also use Dropbox internally because it handles syncing of large files a lot quicker than Drive right now.
