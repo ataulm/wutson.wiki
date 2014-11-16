@@ -1,16 +1,16 @@
 Wutson is a series-tracker for TV, a guide to what's on (do you get it? Do you?). It's similar to SeriesGuide or SeriesAddict, in that you should be able to track the shows that you're watching (and which episodes you've seen).
 
-I wanted to describe how we build apps at Novoda, using an app I wrote as an example. This would include all stages of the project, even how we use tools like GitHub, Basecamp and JIRA to keep everyone involved and invested throughout the project.
+I wanted to document the lifecycle of a project at Novoda, using an app I wrote as an example. This would include explanations about how we use tools like GitHub, Basecamp and JIRA to keep everyone involved and invested throughout the project, and even more importantly, how we've changed the way we use these tools over time.
 
-I chose to work on Wutson because I wasn't fond of any of the existing series trackers ("it's not you... it's me"). It should be quite a visual app so it can highlight the design stages, and also serve as a testbed for an increasing interest I have in accessibility in Android apps.
+I chose to work on Wutson because I wasn't fond of any of the existing series trackers ("it's not you... it's me"). It should be quite a visual, image-heavy app, so it'll be perfect to serve as both a testbed for improving accessibility in Android apps and also a great opportunity to apply Material design across various form factors.
 
-This is how we do.
+This is how we do!
 
 # Tools
 
-This year, Paul and Xavi have been delivering their Software Craftsmanship talk, [Y U No CRAFTSMAN](https://speakerdeck.com/xrigau/y-u-no-craftsman), describing how we work at Novoda, and how we try to encompass the [principles of software craftsmanship](http://manifesto.softwarecraftsmanship.org) in our day-to-day work. But where would a craftsperson be without their set of tools?
+This year, Paul and Xavi have been delivering their Software Craftsmanship talk, [Y U No CRAFTSMAN](https://skillsmatter.com/skillscasts/5992-y-u-no-craftsman), describing how we work at Novoda, and how we try to encompass the [principles of software craftsmanship](http://manifesto.softwarecraftsmanship.org) in our day-to-day work.
 
-What we'll need for this project (subject to change, because... err... agile!):
+But where would a craftsperson be without their set of tools? At Novoda, we use a base set of tools on all projects. The way we use them changes from project to project, and even evolves as we understand our process better. Our toolbox includes:
 
 - JIRA
 - BaseCamp, Google Drive
@@ -18,7 +18,7 @@ What we'll need for this project (subject to change, because... err... agile!):
 - Android Studio, Genymotion
 
 ## JIRA
-_alternatives: Pivotal Tracker, Trello, RedMine_
+_alternatives: Pivotal Tracker, Trello, Mingle_
 
 We use JIRA to organise our time - it provides visibility to all the tasks that we have indicated that we _want_ to achieve in the current sprint and the current status of each of those tasks.
 
@@ -58,8 +58,6 @@ You: "The current implementation matches the existing acceptance criteria so thi
 
 PO: nice.
 
-Wutson will have a private JIRA board (though I may switch to a public Pivotal Tracker/Trello after a while).
-
 # Basecamp, Google Drive
 _alternatives to Basecamp: Freedcamp_  
 _alternatives to Google Drive: Dropbox, SugarSync, Box.com_
@@ -70,19 +68,13 @@ At Novoda, we use Basecamp for discussion. Often, our designers will show design
 
 PSDs, AI and other original files will be handled by the design team. We've got a shared Google Drive (for the project) but the design team (as of writing) also use Dropbox internally because it handles syncing of large files a lot quicker than Drive right now.
 
-Wutson won't use Basecamp nor Google Drive as I'll be working on my own.
-
 # GitHub, Jenkins
 _alternatives to GitHub: BitBucket, Beanstalk_  
-_alternatives to Jenkins: Travis CI, AnthillPro, Greenhouse CI_
+_alternatives to Jenkins: Travis CI, AnthillPro, Go_
 
 All our projects are version controlled using git and we've grown our process to accommodate some of the features available in GitHub, namely Pull Requests (code review) and GitHub wiki.
 
 Anything that hits our main branch (master/develop) has gone through the pull request process. We've also setup Jenkins, a continuous integration server, to trigger a build whenever something has been merged into the main branch.
-
-Wutson will be developed on a [public repo using GitHub](http://www.github.com/ataulm/Wutson) but won't be using a PR process. I've set my default branch to be `dev` and I'll be working on feature branches, and merging back into `dev`. Commits at which releases are made will be merged into `master`.
-
-Wutson won't use a CI.
 
 # Android Studio, Genymotion
 _alternatives to Android Studio: IntelliJ IDEA, Eclipse_  
@@ -92,13 +84,19 @@ We've been using Android Studio since it was released at Novoda. It's approachin
 
 On client projects, we've generally stuck to the stable versions, and only the team lead can give the OK to update so as not to waste time with broken tools.
 
-Given Wutson isn't being developed for a paying client, I'll be running the canary build, and all the latest build tools.
-
 Since Genymotion v2, I can't develop on Android without it. It starts quickly, and I can deploy relatively quickly. The downside is that you need to buy the pro version for screen recording capabilities (we always add screenshots/gifs to pull requests when the UI changes) but I'm happy to switch to a real device when I need to.
 
 # Other tools
 - A physical whiteboard and dry-erase markers to plan things out/draw diagrams
 - Google Keep (or a whiteboard) for the day's TODO list
-- I find SourceTree is invaluable for breaking up changes into small chunks when you've gone too far between commits. On Linux, I used Gitg.
+- I find [SourceTree](http://www.sourcetreeapp.com/) is invaluable for breaking up changes into small chunks when you've gone too far between commits. When I'm on a Linux box, I use [gitg](https://wiki.gnome.org/action/show/Apps/Gitg).
 
-I'll document the process throughout work on Wutson, to better explain how I use the tools listed above and to help describe the (ever-changing) process at Novoda. Stay tuned!
+For Wutson, here's the setup I'll be using:
+
+- JIRA: I'll be using a private JIRA board to keep track of my tasks.
+- Basecamp/Google Drive: I won't be using Basecamp or Google Drive as I don't need to discuss things with myself. I'll keep WIPs and original files locally, and attach final assets to the relevant JIRA tickets.
+- GitHub: Wutson will be developed on a [public repo using GitHub](http://www.github.com/ataulm/Wutson) but I won't be relying on code-review before merging my feature branches back to `dev`.
+- CI: Wutson has a job running on [Travis CI](https://travis-ci.org/ataulm/wutson) which should run whenever something is merged to `dev` or `master`
+- Android Studio/Genymotion: I'll be using the latest version of Android Studio and Android build tools, as well as Genymotion 2.3+. Though we stick to stable(-ish) versions of AS when working on client projects so we don't waste paid-for development time, I'm happy to risk downtime in my personal projects to try out the latest features and fixes.
+
+I'll document the process throughout work on Wutson, to better explain how I use the tools listed above and to help describe the (ever-evolving) process at Novoda. Stay tuned!
