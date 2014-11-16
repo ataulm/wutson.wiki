@@ -1,8 +1,8 @@
-Watson is a series-tracker for TV, a guide to what's on (do you get it? Do you?). It's similar to SeriesGuide or SeriesAddict, in that you should be able to track the shows that you're watching (and which episodes you've seen).
+Wutson is a series-tracker for TV, a guide to what's on (do you get it? Do you?). It's similar to SeriesGuide or SeriesAddict, in that you should be able to track the shows that you're watching (and which episodes you've seen).
 
 I wanted to describe how we build apps at Novoda, using an app I wrote as an example. This would include all stages of the project, even how we use tools like GitHub, Basecamp and JIRA to keep everyone involved and invested throughout the project.
 
-I chose to work on Watson because I wasn't fond of any of the existing series trackers ("it's not you... it's me"). It should be quite a visual app so it can highlight the design stages, and also serve as a testbed for an increasing interest I have in accessibility in Android apps.
+I chose to work on Wutson because I wasn't fond of any of the existing series trackers ("it's not you... it's me"). It should be quite a visual app so it can highlight the design stages, and also serve as a testbed for an increasing interest I have in accessibility in Android apps.
 
 This is how we do.
 
@@ -58,7 +58,7 @@ You: "The current implementation matches the existing acceptance criteria so thi
 
 PO: nice.
 
-Watson will have a private JIRA board (though I may switch to a public Pivotal Tracker/Trello after a while).
+Wutson will have a private JIRA board (though I may switch to a public Pivotal Tracker/Trello after a while).
 
 # Basecamp, Google Drive
 _alternatives to Basecamp: Freedcamp_  
@@ -70,7 +70,7 @@ At Novoda, we use Basecamp for discussion. Often, our designers will show design
 
 PSDs, AI and other original files will be handled by the design team. We've got a shared Google Drive (for the project) but the design team (as of writing) also use Dropbox internally because it handles syncing of large files a lot quicker than Drive right now.
 
-Watson won't use Basecamp nor Google Drive as I'll be working on my own.
+Wutson won't use Basecamp nor Google Drive as I'll be working on my own.
 
 # GitHub, Jenkins
 _alternatives to GitHub: BitBucket, Beanstalk_  
@@ -80,9 +80,9 @@ All our projects are version controlled using git and we've grown our process to
 
 Anything that hits our main branch (master/develop) has gone through the pull request process. We've also setup Jenkins, a continuous integration server, to trigger a build whenever something has been merged into the main branch.
 
-Watson will be developed on a [public repo using GitHub](http://www.github.com/ataulm/watson) but won't be using a PR process. I've set my default branch to be `dev` and I'll be working on feature branches, and merging back into `dev`. Commits at which releases are made will be merged into `master`.
+Wutson will be developed on a [public repo using GitHub](http://www.github.com/ataulm/Wutson) but won't be using a PR process. I've set my default branch to be `dev` and I'll be working on feature branches, and merging back into `dev`. Commits at which releases are made will be merged into `master`.
 
-Watson won't use a CI.
+Wutson won't use a CI.
 
 # Android Studio, Genymotion
 _alternatives to Android Studio: IntelliJ IDEA, Eclipse_  
@@ -92,7 +92,7 @@ We've been using Android Studio since it was released at Novoda. It's approachin
 
 On client projects, we've generally stuck to the stable versions, and only the team lead can give the OK to update so as not to waste time with broken tools.
 
-Given Watson isn't being developed for a paying client, I'll be running the canary build, and all the latest build tools.
+Given Wutson isn't being developed for a paying client, I'll be running the canary build, and all the latest build tools.
 
 Since Genymotion v2, I can't develop on Android without it. It starts quickly, and I can deploy relatively quickly. The downside is that you need to buy the pro version for screen recording capabilities (we always add screenshots/gifs to pull requests when the UI changes) but I'm happy to switch to a real device when I need to.
 
@@ -101,4 +101,4 @@ Since Genymotion v2, I can't develop on Android without it. It starts quickly, a
 - Google Keep (or a whiteboard) for the day's TODO list
 - I find SourceTree is invaluable for breaking up changes into small chunks when you've gone too far between commits. On Linux, I used Gitg.
 
-I'll document the process throughout work on Watson, to better explain how I use the tools listed above and to help describe the (ever-changing) process at Novoda. Stay tuned!
+I'll document the process throughout work on Wutson, to better explain how I use the tools listed above and to help describe the (ever-changing) process at Novoda. Stay tuned!
