@@ -18,10 +18,8 @@ Corl is a software developer in his mid-twenties. He doesn't commute to work so 
 ### Rick
 Rick is a police officer in his early forties. He works long hours in irregular shift patterns; it's difficult for him to maintain a long-term routine because of this. Rick drives to work in his truck, taking his kids to school every day.
 
-
 ### Beth
 Beth is a second-year media arts uni student. She binges on Netflix and Amazon Prime trials when she can, else catches up on her stories by streaming them from various online sources. Her exam period is approaching, and she's been studying hard - no TV shows/movies til exams are finished!
-
 
 ### Maggie
 Maggie is a final year computer science student. She torrents a lot, but does so like a pro; all the shows she watches are set up to download automatically, and she even gets a push notification on her phone when something has been downloaded. With all this automation, she's on top of her studies and doesn't feel much pressure to work much harder with exams approaching. In fact, she might watch a movie now...
@@ -32,7 +30,6 @@ When we write user personas, we should get a feel of the characters in the gener
 // TODO
 
 ![Post-its with all the various screens of the app](planning_screens.jpg)
-
 
 ## Mock data
 // TODO
