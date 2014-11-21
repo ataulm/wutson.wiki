@@ -1,2 +1,4 @@
 - 01 serves as an introduction to the tools we use and how we use them
 - 02 describes how this project was bootstrapped
+- 03 is an overview for how to manage string resources to not go crazy during translation
+- 04 shows how we'll use styles to separate layout from... style
