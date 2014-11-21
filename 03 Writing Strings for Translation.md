@@ -134,10 +134,4 @@ and our `strings-movies.xml` can be changed willy-nilly; it is not affected by t
 - in `strings.xml`, I added the new resources at the bottom. You can try to organise this file, but I don't see the point; translation (management) software will often strip any comments and linebreaks out, and you should have no reason to come into this file except to add new resources.
 - in the `strings-movies.xml`, I was able to delete (/rename) keys because the translation process wouldn't be affected. This enables us to refactor names to improve clarity and accurate reflect the context.
 
-As a final step, which will differ depending on your translation technique, you'll want to periodically remove the string resources you're not using. You should coordinate with whoever is managing translations; often with translation management software, if you delete a resource locally, but not on the software, the next time you do translations, it'll send the translations back, including the resources you've deleted.
-
-It's not just about the translation process.  I like how everything has its place, a nice order and process to things..!
-
-<center>
-  <img src="strings_demon_headmaster.jpg" alt="The Demon Headmaster looking like a boss" />
-</center>
+As a final step, which will differ depending on your translation technique, you'll want to periodically remove the string resources you're no longer using. These should be flagged by lint, but you should coordinate with whoever is managing translations; often with translation management software, if you delete a resource locally, but not on the software, the next time you do translations, it'll send the translations back, including the resources you've deleted.
