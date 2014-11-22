@@ -42,8 +42,9 @@ The `RecyclerView` in this case is just a container - it has no padding, [no bac
 		android:layout_width="wrap_content"
 		android:layout_height="wrap_content" />
 
-
 Here we've got a style applied too. This will be applied everywhere a `TrendingShowsItemView` is inflated using this layout.
+
+With the actual styles themselves, we split them into different files based on where they are used. We add a namespace for each file; here the [dot notation is (ab)used](http://developer.android.com/guide/topics/ui/themes.html#Inheritance) just to provide context whenever we use a particular style.
 
 `trending-shows-styles.xml`:
 
@@ -81,7 +82,7 @@ Apart from those, we have a `wutson_styles.xml` file where we specify the themes
 The rules are simple:
 
 - For each screen, XYZ, add an XML resource file, `xyz-styles.xml`
-- Extract all eligible attributes as styles (considering scope, as per Dave Smith's [article][davesmith-styles]), regardless of whether this view is only used once
+- Extract all eligible attributes as a style (considering scope, as per Dave Smith's [article][davesmith-styles]), regardless of whether the style is only used once
 
 ## Ugh, must I?
 It's up to you and your team.
