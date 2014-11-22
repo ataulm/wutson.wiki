@@ -63,7 +63,7 @@ With the actual styles themselves, we split them into different files based on w
 	</resources>
 
 
-Apart from those, we have a `wutson_styles.xml` file where we specify the themes we set in the AndroidManifest for the Application/Activity elements, and also styles which are not screen-specific (e.g. a base `Button` style):
+Additionally, there is an application-wide styles file where we specify the themes that are set in the AndroidManifest, and also styles which are not screen-specific (e.g. a base `Button` style):
 
 `wutson-styles.xml`:
 
