@@ -105,4 +105,4 @@ The difference in approach is that we don't _want_ to be thoughtful - I want to 
 The other nice (albeit rare) thing is that our designers can now fiddle with those files directly, while devs continue to work on functional aspects of the screen.
 
 ## Can we take this approach further?
-Yes, a hundred times yes. I'm glad you asked. In my next post, I'll show you how I'll be organising color and dimension resources in Wutson, and the reasons why.
+Yes, a hundred times yes. I'm glad you asked. In my next post, I'll show you how color and dimension resources will be organised in Wutson, and the reasons why.
