@@ -80,7 +80,7 @@ Additionally, we define the themes that are set in the AndroidManifest, and also
 The rules are simple:
 
 - For each screen, XYZ, add an XML resource file, `xyz-styles.xml`
-- Extract all eligible attributes as a style (considering scope, as per Dave Smith's [article][davesmith-styles]), regardless of whether the style is only used once
+- Extract all eligible attributes as a style (considering scope, as per Dave Smith's [article][davesmith-styles] - any attribute with _layout_xyz_ should not be extracted), regardless of whether the style is only used once
 - Name your base styles with the `ScreenNameSpace.ComponentName`
 - Delete your unused styles(!)
 
