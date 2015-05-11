@@ -25,12 +25,12 @@ All the visible text that should be included as string resources are highlighted
 
 Consider the first approach, which is to use a single `strings.xml` for all English string resources (`ID : "value"`):
 
-activity_movie_label : "Movies"
-movies_tab_label_search : "Search"
-movies_tab_label_watchlist : "Watchlist"
-movies_tab_label_collection : "Collection"
-movies_hint_search : "Type a movie title"
-tmdb_attribution : "powered by TMDb"
+    activity_movie_label : "Movies"
+    movies_tab_label_search : "Search"
+    movies_tab_label_watchlist : "Watchlist"
+    movies_tab_label_collection : "Collection"
+    movies_hint_search : "Type a movie title"
+    tmdb_attribution : "powered by TMDb"
 
 
 Now we send this off to be translated and in the meantime, we continue working.
@@ -75,32 +75,32 @@ Some rules: - literals for text that a user will see should only exist in `strin
 
 Instead of `strings.xml`:
 
-activity_movie_label : "Movies"
-movies_tab_label_search : "Search"
-movies_tab_label_watchlist : "Watchlist"
-movies_tab_label_collection : "Collection"
-movies_hint_search : "Type a movie title"
-tmdb_attribution : "powered by TMDb"
+    activity_movie_label : "Movies"
+    movies_tab_label_search : "Search"
+    movies_tab_label_watchlist : "Watchlist"
+    movies_tab_label_collection : "Collection"
+    movies_hint_search : "Type a movie title"
+    tmdb_attribution : "powered by TMDb"
 
 
 We'll have `strings.xml`:
 
-movies : "Movies"
-search : "Search"
-watchlist : "Watchlist"
-collection : "Collection"
-type_movie_title : "Type a movie title"
-powered_by_tmdb : "powered by TMDb"
+    movies : "Movies"
+    search : "Search"
+    watchlist : "Watchlist"
+    collection : "Collection"
+    type_movie_title : "Type a movie title"
+    powered_by_tmdb : "powered by TMDb"
 
 
 and `strings-movies.xml`:
 
-movies_activity_label : @string/movies
-movies_tab_label_search : @string/search
-movies_tab_label_watchlist : @string/watchlist
-movies_tab_label_collection : @string/collection
-movies_hint_search : @string/type_movie_title
-tmdb_attribution : @string/powered_by_tmdb
+    movies_activity_label : @string/movies
+    movies_tab_label_search : @string/search
+    movies_tab_label_watchlist : @string/watchlist
+    movies_tab_label_collection : @string/collection
+    movies_hint_search : @string/type_movie_title
+    tmdb_attribution : @string/powered_by_tmdb
 
 
 ## Making changes
@@ -113,24 +113,24 @@ Now we've sent `strings.xml` off to be translated, let's make those changes agai
 
 We can add new resources to `strings.xml` without incident (they'll not be translated though):
 
-movies : "Movies"
-search : "Search"
-watchlist : "Watchlist"
-collection : "Collection"
-type_movie_title : "Type a movie title"
-powered_by_tmdb : "powered by TMDb"
-search_with_ellipses : "Search..."
-powered_by_abcd : "powered by ABCd"
+    movies : "Movies"
+    search : "Search"
+    watchlist : "Watchlist"
+    collection : "Collection"
+    type_movie_title : "Type a movie title"
+    powered_by_tmdb : "powered by TMDb"
+    search_with_ellipses : "Search..."
+    powered_by_abcd : "powered by ABCd"
 
 
 and our `strings-movies.xml` can be changed willy-nilly; it is not affected by the translation process:
 
-movies_screen_label : @string/movies
-movies_tab_label_search : @string/search_ellipses
-movies_tab_label_watchlist : @string/watchlist
-movies_tab_label_collection : @string/collection
-movies_hint_search : @string/type_movie_title
-movies_data_source_attribution : @string/powered_by_abcd
+    movies_screen_label : @string/movies
+    movies_tab_label_search : @string/search_ellipses
+    movies_tab_label_watchlist : @string/watchlist
+    movies_tab_label_collection : @string/collection
+    movies_hint_search : @string/type_movie_title
+    movies_data_source_attribution : @string/powered_by_abcd
 
 
 *   in `strings.xml`, I added the new resources at the bottom. You can try to organise this file, but I don't see the point; translation (management) software will often strip any comments and linebreaks out, and you should have no reason to come into this file except to add new resources.
